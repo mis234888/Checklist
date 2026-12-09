@@ -1,0 +1,12 @@
+# Supabase CLI temp files
+supabase/.temp/
+
+# Node modules
+node_modules/
+
+# Analysis/debug files (not part of project)
+inline_app.js
+
+# Environment files
+.env
+.env.local
